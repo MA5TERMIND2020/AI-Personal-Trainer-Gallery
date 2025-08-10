@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>AI Personal Trainer Gallery</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: linear-gradient(145deg, #0f0f0f, #1c1c1c);
+      color: #ffffff;
+      overflow-x: hidden;
+    }
+
+    header {
+      text-align: center;
+      padding: 3rem 1rem;
+      background: radial-gradient(circle, #00ffe0 0%, #001010 100%);
+      color: #00ffe0;
+      box-shadow: 0 4px 20px rgba(0, 255, 224, 0.3);
+    }
+
+    header h1 {
+      font-size: 3rem;
+      letter-spacing: 1px;
+      margin: 0;
+      text-shadow: 0 0 20px #00ffe0;
+    }
+
+    .container {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 2rem;
+      padding: 3rem 2rem;
+    }
+
+    .card {
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid #00ffe050;
+      border-radius: 20px;
+      padding: 2rem;
+      position: relative;
+      overflow: hidden;
+      box-shadow: 0 0 30px rgba(0, 255, 224, 0.1);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 0 40px rgba(0, 255, 224, 0.4);
+    }
+
+    .card::before {
+      content: "";
+      position: absolute;
+      top: -50%;
+      left: -50%;
+      width: 200%;
+      height: 200%;
+      background: conic-gradient(from 180deg at 50% 50%, #00ffe0, transparent 30%);
+      animation: rotate 4s linear infinite;
+      z-index: 0;
+    }
+
+    .card-content {
+      position: relative;
+      z-index: 1;
+    }
+
+    @keyframes rotate {
+      to {
+        transform: rotate(360deg);
+      }
+    }
+
+    .avatar-image {
+      width: 100%;
+      height: 300px;
+      background-color: #222;
+      background-size: cover;
+      background-position: center;
+      border-radius: 15px;
+      margin-bottom: 1rem;
+    }
+
+    h2 {
+      margin-top: 0;
+      color: #00ffe0;
+    }
+
+    p {
+      color: #ccc;
+    }
+
+    .label {
+      font-size: 0.85rem;
+      color: #888;
+      margin-top: 1rem;
+    }
+
+    .card video {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  margin-top: 1rem;
+  border-radius: 10px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 2rem 1rem;
+      font-size: 0.9rem;
+      color: #555;
+      border-top: 1px solid #222;
+    }
+
+    .avatar-image, .card video {
+  width: 100%;
+  height: 300px;
+  object-fit: contain;
+  background-color: #000;
+  margin-bottom: 1rem;
+  border-radius: 10px;
+    }
+
+    .label {
+  font-size: 0.85rem;
+  color: #888;
+  margin-top: 1rem;
+  line-height: 1.5;
+  white-space: pre-line;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>AI Personal Trainer Gallery</h1>
+</header>
+
+<div class="container">
+  <!-- Avatar 1 -->
+  <div class="card">
+    <div class="card-content">
+      <img src="img/Steve.png" alt="Trainer Steve" class="avatar-image" />
+      <h2>Trainer Steve</h2>
+      <p>A high-energy coach with a focus on endurance, motivation, and science-backed routines.</p>
+      <div class="label">
+        Generated with:<br>
+        Image: HeyGen.com<br>
+        Video: HeyGen.com<br>
+        Lip Sync: HeyGen.com
+      </div>
+      <video controls>
+        <source src="vid/Steve_vid.mp4" type="video/mp4">
+        Your browser does not support the video tag.
+      </video>
+    </div>
+  </div>
+
+  <!-- Avatar 2 -->
+  <div class="card">
+    <div class="card-content">
+        <img src="img/Alpha.jpg" alt="Trainer Alpha" class="avatar-image" />
+      <h2>Trainer Alpha</h2>
+      <p>Focused on holistic health, mindfulness, and next-gen fitness techniques.</p>
+      <div class="label">
+        Generated with:<br>
+        Image: Bing Image Generator<br>
+        Video: Vidu.com<br>
+        Lip Sync: KLingAI.com
+      </div>
+      <video controls>
+        <source src="vid/Alpha_vid.mp4" type="video/mp4">
+        Your browser does not support the video tag.
+      </video>
+    </div>
+  </div>
+
+  <!-- Avatar 3 -->
+  <div class="card">
+    <div class="card-content">
+        <img src="img/Nova.jpg" alt="Trainer Nova" class="avatar-image" />
+      <h2>Trainer Nova</h2>
+      <p>Specializes in strength training and body recomposition, with a futuristic edge.</p>
+      <div class="label">
+        Generated with:<br>
+        Image: Leonardo.ai<br>
+        Video: Artlist.io<br>
+        Lip Sync: Deevid.ai
+      </div>
+      <video controls>
+        <source src="vid/Nova_vid.mp4" type="video/mp4">
+        Your browser does not support the video tag.
+      </video>
+    </div>
+  </div>
+</div>
+
+<footer>
+  &copy; 2025 AI Trainer Showcase. Designed for innovation.
+</footer>
+
+</body>
+</html>
